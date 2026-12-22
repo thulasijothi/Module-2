@@ -8,9 +8,9 @@ This project demonstrates a simple Python program to generate **Pascal’s Trian
 Write a Python Program to print pyramid pattern of numbers .Get the input for the number of rows.
 
 ## 🧠 Algorithm
-1.Start the program.
-2.Read the number of rows from the user.
-3.Use a for loop to iterate through each row (from 1 to the given number of rows).
+1.Start the program
+2.Read the number of rows from the user
+3.Use a for loop to iterate through each row (from 1 to the given number of rows)
 4.For each row:
     Print spaces to center-align the pyramid.
     Print numbers increasing from 1 up to the current row number.
