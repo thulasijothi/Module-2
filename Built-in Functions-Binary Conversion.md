@@ -17,7 +17,7 @@ Write a python program to convert the decimal number to binary number using buil
 6.End
 
 ## 🧾 Program
-'''PY
+'''py
 def dec(n):
     return bin(n)  
 d=int(input())
