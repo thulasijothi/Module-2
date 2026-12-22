@@ -21,9 +21,12 @@ Write a python program to convert the decimal number to binary number using buil
 '''python
 
 def dec(n):
-    return bin(n)  
+    return bin(n) 
+    
 d=int(input())
+
 binary_number = dec(d)
+
 print(binary_number)
 
 '''
