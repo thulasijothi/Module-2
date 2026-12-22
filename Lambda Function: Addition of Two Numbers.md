@@ -7,11 +7,17 @@ The expression is -
 
 ## 🧠 Algorithm
 1.Start the program.
+
 2.Read the values of x, y, and z from the user.
+
 3.Define a lambda function that calculates the value of the expression:
+
         (x+10)+(y+2)×z
+        
 4.Call the lambda function by passing x, y, and z as arguments.
+
 5.Print the result.
+
 6.End the program.
 
 ## 🧾 Program
