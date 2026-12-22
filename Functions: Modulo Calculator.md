@@ -24,6 +24,7 @@ Write a python program to define a function that accepts 2 values and return its
 8.End the program.
 
 ## 🧾 Program
+'''py
 def result(a, b):
     sum = a+b
     sub = a-b
@@ -31,9 +32,12 @@ def result(a, b):
     print(f"Sum is {sum}, Sub is {sub}, & Multiply is {mul}")
 
 a = int(input())
+
 b = int(input())
+
 result(a,b)
 
+'''
 ## Output
 ![image](https://github.com/user-attachments/assets/483db2ae-9567-4571-ac35-6cef77d6650f)
 
