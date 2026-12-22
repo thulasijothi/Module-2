@@ -15,13 +15,14 @@ The expression is -
 6.End the program.
 
 ## 🧾 Program
+```py
 x = int(input())
 y = int(input())
 z = int(input())
 
 expr = lambda x, y, z: (x + 10) + (y + 2) * z
 print(expr(x, y, z))
-
+```
 ## Output
 ![image](https://github.com/user-attachments/assets/2535f7aa-5429-44ba-aae0-9b4d5933ff7f)
 
