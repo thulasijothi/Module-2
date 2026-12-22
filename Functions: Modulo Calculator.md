@@ -25,6 +25,7 @@ Write a python program to define a function that accepts 2 values and return its
 
 ## 🧾 Program
 '''py
+
 def result(a, b):
 
     sum = a+b
